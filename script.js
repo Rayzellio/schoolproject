@@ -168,23 +168,6 @@ venusMesh.userData.ToScale = new THREE.Vector3(venusMesh.scale.x * 1.5, venusMes
 
 scene.add(venusMesh)
 
-let earth;
-
-loader.load(
-    'models/earth.glb',
-    (gltf) => {
-        earth = gltf.scene
-        earth.scale.set(0.5, 0.5, 0.5)
-        earth.position.set(0, 0, 0)
-        scene.add(earth)
-    },
-    (xhr) => {
-        console.log((xhr.loaded / xhr.total * 100) + "% load")
-    },
-    (error) => {
-        console.error(error)
-    }
-    )
 
 
 // ---------------------------------------------
