@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstroMath</title>
+    <link rel="icon" href="./images/logo.jpg">
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+        {
+          "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/",
+            "gsap": "https://unpkg.com/gsap@3.15.0",
+            "lines": "https://cdn.jsdelivr.net/npm/meshline@3.3.1/dist/index.min.js",
+            "trails": "https://cdn.jsdelivr.net/gh/mkkellogg/TrailRendererJS@master/js/TrailRenderer.js"
+          }
+        }
+    </script>
+</head>
+
+<body>
+  <div class="triangle_container">
+    <img class="triangle_img" src="./images/triangle.png" alt="">
+  </div>
+
+  <div class="planet_container"></div>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>

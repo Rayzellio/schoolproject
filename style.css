@@ -1,0 +1,26 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+:root {
+    --index: calc(1vw + 1vh);
+    --sus: calc(1vw / 1vh);
+}
+
+.triangle_container {
+    position: absolute;
+    right: 0;
+    margin-right: var(--index);
+    z-index: 2;
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: calc(var(--index) * 0.5);
+    opacity: 0;
+}
+
+.triangle_img {
+    width: 90%;
+    height: 90%;
+}
